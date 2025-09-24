@@ -1,0 +1,39 @@
+{
+    "folders": [
+        {
+            "path": "."
+        }
+    ], 
+    "settings": {
+        "antlr4.debug": {
+            "visualParseTreeHorizontal": true,
+            "visualParseTreeClustered": false
+        },
+        "antlr4.generation": {
+            "outputDir": "/Users/reemothman/IdeaProjects/A2.3/generated",
+            "mode": "external",
+            "language": "Java",
+            "listeners": true,
+            "visitors": true
+        },
+        "launch": {
+            "configurations": [
+                {
+                    "type": "antlr-debug",
+                    "request": "launch",
+                    "name": "Debug A2.3",
+                    "grammar": "/Users/reemothman/IdeaProjects/A2.3/OFP.g4",
+                    "input": "/Users/reemothman/IdeaProjects/A2.3/ofp_examples/arithmetic.ofp",
+                    "visualParseTree": true
+
+                }
+            ]
+        },
+        "java.project.referencedLibraries": [
+        "/Users/reemothman/Downloads/ANTLR_Starter_Kit_2025/install/antlr4-4.13.1.jar",
+        "/Users/reemothman/Downloads/ANTLR_Starter_Kit_2025/install/antlr4-runtime-4.13.1.jar",
+        "/Users/reemothman/Downloads/ANTLR_Starter_Kit_2025/install/org.abego.treelayout.core-1.0.3.jar"
+        ],
+
+    }
+}
